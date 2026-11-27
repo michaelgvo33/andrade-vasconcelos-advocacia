@@ -3,7 +3,7 @@
 Projeto fictício de demonstração para portfólio, desenvolvido com HTML, CSS e JavaScript puro.
 
 ## Como executar
-1. Clone ou baixe este repositório.
+1. Extraia a pasta do ZIP.
 2. Abra a pasta no VS Code.
 3. Abra `index.html` no navegador ou utilize a extensão Live Server.
 
